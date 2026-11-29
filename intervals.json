@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:50:05.135632",
+  "generated_at": "2026-11-29T04:59:28.521643",
   "version": "3.101",
   "script_hash": "99ee8e8242e2",
   "scan_hours": 72,
@@ -456,58 +456,6 @@
           "zone": 2,
           "training_load": 0.17006803,
           "decoupling": -0.011113757
-        }
-      ]
-    },
-    {
-      "activity_id": "i210262744",
-      "date": "2026-11-14",
-      "type": "Run",
-      "name": "Marseille Course \u00e0 pied sur piste",
-      "interval_summary": [
-        "1x 17m19s 318w",
-        "1x 34m40s 360w",
-        "1x 26m19s 349w"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "1039s@318w72rpm",
-          "duration_secs": 1039,
-          "avg_power": 318,
-          "max_power": 446,
-          "avg_hr": 121,
-          "max_hr": 136,
-          "avg_cadence": 72.46702,
-          "zone": 2,
-          "training_load": 13.182121,
-          "decoupling": 1.5891076
-        },
-        {
-          "type": "WORK",
-          "label": "2080s@360w85rpm",
-          "duration_secs": 2080,
-          "avg_power": 360,
-          "max_power": 465,
-          "avg_hr": 130,
-          "max_hr": 142,
-          "avg_cadence": 84.67416,
-          "zone": 2,
-          "training_load": 29.230036,
-          "decoupling": 4.4974785
-        },
-        {
-          "type": "WORK",
-          "label": "1579s@349w85rpm",
-          "duration_secs": 1579,
-          "avg_power": 349,
-          "max_power": 432,
-          "avg_hr": 129,
-          "max_hr": 142,
-          "avg_cadence": 84.534355,
-          "zone": 2,
-          "training_load": 22.166813,
-          "decoupling": 1.4852616
         }
       ]
     },
