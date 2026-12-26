@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:56:28.397264",
+  "generated_at": "2026-12-26T16:45:31.334216",
   "version": "3.101",
   "script_hash": "99ee8e8242e2",
   "scan_hours": 72,
@@ -1305,6 +1305,85 @@
           "zone": 6,
           "training_load": 0.9195378,
           "decoupling": -6.383628
+        }
+      ]
+    },
+    {
+      "activity_id": "i228002360",
+      "date": "2026-12-26",
+      "type": "Run",
+      "name": "Canet de Mar Course \u00e0 pied",
+      "interval_summary": [
+        "1x 6m33s 219w",
+        "1x 6m46s 416w",
+        "1x 7m33s 456w",
+        "1x 11m18s 400w",
+        "1x 2m30s 268w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "393s@219w72rpm",
+          "duration_secs": 393,
+          "avg_power": 219,
+          "max_power": 558,
+          "avg_hr": 122,
+          "max_hr": 144,
+          "avg_cadence": 72.41476,
+          "zone": 1,
+          "training_load": 2.4305408,
+          "decoupling": 6.758964
+        },
+        {
+          "type": "WORK",
+          "label": "406s@416w74rpm",
+          "duration_secs": 406,
+          "avg_power": 416,
+          "max_power": 569,
+          "avg_hr": 149,
+          "max_hr": 170,
+          "avg_cadence": 73.63054,
+          "zone": 3,
+          "training_load": 9.451796,
+          "decoupling": 12.459137
+        },
+        {
+          "type": "WORK",
+          "label": "453s@456w75rpm",
+          "duration_secs": 453,
+          "avg_power": 456,
+          "max_power": 574,
+          "avg_hr": 173,
+          "max_hr": 181,
+          "avg_cadence": 74.62914,
+          "zone": 4,
+          "training_load": 11.713139,
+          "decoupling": 6.001124
+        },
+        {
+          "type": "WORK",
+          "label": "678s@400w83rpm",
+          "duration_secs": 678,
+          "avg_power": 400,
+          "max_power": 637,
+          "avg_hr": 158,
+          "max_hr": 179,
+          "avg_cadence": 83.24521,
+          "zone": 3,
+          "training_load": 5.4610376
+        },
+        {
+          "type": "WORK",
+          "label": "150s@268w87rpm",
+          "duration_secs": 150,
+          "avg_power": 268,
+          "max_power": 384,
+          "avg_hr": 145,
+          "max_hr": 151,
+          "avg_cadence": 87.0,
+          "zone": 2,
+          "training_load": 1.2166775,
+          "decoupling": -8.861946
         }
       ]
     }
